@@ -1,0 +1,47 @@
+
+:root {
+  /* Light theme colors (default) */
+  --bg-primary: #f4f4f4;
+  --bg-secondary: #ffffff;
+  --bg-navbar: #2c3e50;
+  --text-primary: #333333;
+  --text-secondary: #555555;
+  --text-muted: #7f8c8d;
+  --border-color: #ecf0f1;
+  --accent-color: #3498db;
+  --accent-hover: #2980b9;
+  --error-bg: #e74c3c;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+  --card-shadow-hover: rgba(0, 0, 0, 0.15);
+}
+
+/* Dark theme colors */
+body.dark {
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --bg-navbar: #1e1e1e;
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-muted: #888888;
+  --border-color: #404040;
+  --accent-color: #5dade2;
+  --accent-hover: #3498db;
+  --error-bg: #c0392b;
+  --card-shadow: rgba(0, 0, 0, 0.3);
+  --card-shadow-hover: rgba(0, 0, 0, 0.5);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
